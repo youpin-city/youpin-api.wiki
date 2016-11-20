@@ -1,17 +1,15 @@
 # Pin Status
 
-This is a list of status.
+This is a list of all statuses. Under Saraban and Physical column showed what next statuses are possible for each role. **Note:** `Archived` pin will be treated as a flag, not status.
 
 | Status | Description | Saraban | Physical |
 | ----- |------| ----- | ----- |
-| Pending | | Unassigned<br>Assigned<br>Rejected<br>Duplicated | n/a |
-| Unassigned (Verified) | | Assigned<br>Resolved<br>Rejected<br>Duplicated | n/a |
-| Assigned | | n/a | Unassigned<br>Processing |
-| Processing | | n/a | Unassigned<br>Resolved |
-| Resolved | | Assigned | n/a |
-| Rejected | | n/a | n/a |
-| Duplicated | | n/a | n/a |
+| Pending | | Unassigned<br>Assigned<br>Processing<br>Resolved<br>Rejected<br>Duplicated | n/a |
+| Unassigned (Verified) | | Assigned<br>Processing<br>Resolved<br>Rejected<br>Duplicated | n/a |
+| Assigned | | Unassigned<br>Processing<br>Resolved<br>Rejected<br>Duplicated | Unassigned<br>Processing |
+| Processing | | Unassigned<br>Assigned<br>Resolved<br>Rejected<br>Duplicated | Unassigned<br>Resolved |
+| Resolved | | Unassigned<br>Assigned<br>Processing<br>Rejected<br>Duplicated | n/a |
+| Rejected | | Unassigned<br>Assigned<br>Processing<br>Resolved<br>Duplicated| n/a |
+| Duplicated | | Unassigned<br>Assigned<br>Processing<br>Resolved<br>Rejected| n/a |
 
-**Note:**
 
-`Archived` pin will be treated as a flag, not status.
