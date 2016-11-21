@@ -1,6 +1,16 @@
 # Status
 
-This is a list of all statuses. Under Saraban and Physical column showed what next statuses are possible for each role. **Note:** `Archived` pin will be treated as a flag, not status.
+This table shows possible pin statuses. You can see what status can be updated  Under Saraban and Physical columns shows what status is possible given current status, per user role are possible for each role. 
+
+### Fields 
+
+- **Status** Pin status.
+- **Archived** Default to `false`.
+
+**Notes** 
+
+- *Archived pins* can be set by set `Archived` flag to `true`, not by updating status.
+
 
 | Status | Description | Saraban | Physical |
 | ----- |------| ----- | ----- |
@@ -14,8 +24,10 @@ This is a list of all statuses. Under Saraban and Physical column showed what ne
 
 # Location
 
-Pin location can be represented in various forms. Minimum requirement is Geo Point. Some may argue that too should be optional because many client applications (e.g. web version of Facebook messenger) do not support Share Location. But for current specification, Geo Point is mandatory.
+Pin location can be represented in various forms. Minimum requirement is GPS. Some may argue that GPS should be optional too because some client applications (e.g. web version of Facebook messenger) do not support sharing user's location. But for current specification, GPS is mandatory.
 
-- **Geo Point** Latitude, longitude
-- **Place Name** (optional) This can be derived from Facebook's place name
+### Fields
+
+- **GPS** Location in lat/long.
+- **Place Name** (optional) This can be derived from Facebook's place name.
 - **Location Description** (optional) More details such as room number, floor, etc.
