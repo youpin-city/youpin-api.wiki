@@ -1,5 +1,3 @@
-# User Roles
-
 | Role | Permissions |
 | ----- |------|
 | Super Admin | Able to do everything |
